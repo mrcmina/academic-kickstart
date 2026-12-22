@@ -35,7 +35,7 @@ abstract: The Spectral Variation Hypothesis suggests that differences in spectra
 links:
 #- name: "Blog post"
 #  url: "https:addlink"
-url_pdf: "publication/torresani_et-al_2026_intjrs/torresani_et-al_2026.pdf"
+url_pdf: "publication/torresani_et-al_2026_intjrs/torresani_et-al_2025.pdf"
 url_code: ''
 url_dataset: ''
 url_poster: ''
